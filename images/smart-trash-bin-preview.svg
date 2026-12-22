@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" role="img" aria-labelledby="title">
+  <title id="title">Smart trash bin project illustration</title>
+  <rect width="800" height="420" fill="#f2f6ff"/>
+  <rect x="62" y="46" width="676" height="328" rx="18" fill="#fff" stroke="#e1e8f3" stroke-width="2"/>
+  <text x="104" y="105" fill="#17191d" font-family="Arial,sans-serif" font-size="25" font-weight="700">SMART TRASH BIN</text>
+  <text x="104" y="134" fill="#687386" font-family="Arial,sans-serif" font-size="14">A cleaner school, supported by simple technology</text>
+  <rect x="109" y="183" width="204" height="150" rx="14" fill="#edf3ff"/>
+  <rect x="151" y="219" width="120" height="88" rx="12" fill="#3568d4"/>
+  <path d="M143 211h136l-9-17h-118z" fill="#274f9e"/>
+  <path d="M173 239h76v51h-76z" fill="#fff" opacity=".94"/>
+  <path d="M194 267l10 10 24-27" fill="none" stroke="#3568d4" stroke-linecap="round" stroke-linejoin="round" stroke-width="7"/>
+  <circle cx="211" cy="177" r="13" fill="#d9e6ff" stroke="#3568d4" stroke-width="3"/>
+  <path d="M205 177h12m-6-6v12" stroke="#3568d4" stroke-linecap="round" stroke-width="2"/>
+  <g>
+    <rect x="354" y="183" width="326" height="65" rx="10" fill="#f7f9fc"/>
+    <rect x="354" y="263" width="326" height="65" rx="10" fill="#f7f9fc"/>
+  </g>
+  <g fill="#e4edff">
+    <circle cx="393" cy="215" r="20"/><circle cx="393" cy="295" r="20"/>
+  </g>
+  <g fill="none" stroke="#3568d4" stroke-linecap="round" stroke-width="3">
+    <path d="M383 215h20m-10-10v20"/><path d="M383 295h20m-10-10v20"/>
+  </g>
+  <text x="428" y="211" fill="#293342" font-family="Arial,sans-serif" font-size="14" font-weight="700">Automatic sorting</text>
+  <text x="428" y="231" fill="#687386" font-family="Arial,sans-serif" font-size="12">Sensors help direct waste into the bin</text>
+  <text x="428" y="291" fill="#293342" font-family="Arial,sans-serif" font-size="14" font-weight="700">Collection alert</text>
+  <text x="428" y="311" fill="#687386" font-family="Arial,sans-serif" font-size="12">GSM module sends a text when full</text>
+</svg>

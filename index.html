@@ -1,0 +1,147 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Arljay Marc Diolata — IT student and aspiring web developer from the Philippines.">
+  <title>Arljay Marc Diolata | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navigation container" aria-label="Main navigation">
+      <a class="logo" href="#home" aria-label="Arljay Marc Diolata, home">AMD<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> Based in the Philippines</p>
+        <h1>Arljay Marc <span>Diolata.</span></h1>
+        <p class="hero-title">IT Student &amp; Aspiring Web Developer</p>
+        <p class="hero-description">I build websites and experiment with electronics. My projects range from a guide to online scams in the Philippines to a bin that texts you when it’s full.</p>
+        <div class="button-row">
+          <a class="button button-primary" href="#projects">View Projects <span aria-hidden="true">↗</span></a>
+          <a class="button button-secondary" href="#contact">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-image-wrap">
+        <img class="hero-image" src="images/pfp.png" width="1254" height="1254" alt="Arljay Marc Diolata">
+        <span class="image-caption" aria-hidden="true">&lt;/&gt;</span>
+      </div>
+    </section>
+
+    <section class="section section-tint" id="about">
+      <div class="container about-grid">
+        <div>
+          <p class="eyebrow">A little about me</p>
+          <h2>From websites<br><span class="text-accent">to sensors.</span></h2>
+        </div>
+        <div class="about-copy">
+          <p>I'm Arljay Marc Diolata, an IT student in the Philippines. I like figuring out how software can make everyday tasks easier.</p>
+          <p>With AntiScam PH, I’m learning how to explain scam warning signs clearly. My Smart Trash Bin project gave me a different challenge — connecting sensors to an Arduino and triggering a text alert when the bin fills up.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">What I work with</p>
+          <h2>Skills &amp; tools</h2>
+        </div>
+      </div>
+      <ul class="skills-grid">
+        <li class="skill-card">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 3l-4 18"/></svg>
+          <h3>Programming</h3>
+          <p>I built AntiScam PH with C# for authentication and AI scam detection, PostgreSQL for data storage, and HTML, CSS and JavaScript for the interface.</p>
+          <ul class="tag-list"><li>C# (.NET 8 / ASP.NET Core)</li><li>HTML</li><li>CSS</li><li>JavaScript</li><li>SQL (PostgreSQL)</li></ul>
+        </li>
+        <li class="skill-card">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14a8 3 0 0 0 16 0V5M4 12a8 3 0 0 0 16 0"/></svg>
+          <h3>Development tools</h3>
+          <p>I keep my AntiScam PH code on GitHub and host the demo on Render.</p>
+          <ul class="tag-list"><li>GitHub</li><li>Supabase</li><li>Render</li></ul>
+        </li>
+        <li class="skill-card">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/><path d="M9 9h6v6H9zM9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3M19 9h3m-3 6h3"/></svg>
+          <h3>Electronics</h3>
+          <p>My Smart Trash Bin uses a sensor to check the fill level and a GSM module to send text alerts.</p>
+          <ul class="tag-list"><li>Arduino Uno</li><li>Ultrasonic sensor</li><li>GSM module</li></ul>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section section-tint" id="projects">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Selected work</p>
+            <h2>Projects</h2>
+          </div>
+          <p class="section-intro">A few things I've been learning by building.</p>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card project-featured">
+            <a class="project-image-link" href="https://github.com/" aria-label="View AntiScam PH on GitHub">
+              <img class="project-image" src="images/antiscam-preview.svg" alt="AntiScam PH project preview">
+            </a>
+            <div class="project-content">
+              <div class="project-title-row"><h3>AntiScam PH</h3><span class="featured-label">Featured</span></div>
+              <p>A project focused on helping people recognize and learn about common online scams in the Philippines.</p>
+              <ul class="tag-list" aria-label="Technologies"><li>C# (.NET 8 / ASP.NET Core)</li><li>HTML</li><li>CSS</li><li>JavaScript</li><li>SQL (PostgreSQL)</li></ul>
+              <div class="project-links"><a href="https://github.com/">GitHub <span aria-hidden="true">↗</span></a><a href="https://antiscamph-staging.onrender.com/" target="_blank" rel="noopener noreferrer">Live Demo <span aria-hidden="true">↗</span></a></div>
+            </div>
+          </article>
+          <article class="project-card">
+            <a class="project-image-link" href="https://www.scribd.com/document/625323348/SMART-TRASH-BIN" target="_blank" rel="noopener noreferrer" aria-label="View Smart Trash Bin project document on Scribd">
+              <img class="project-image" src="images/smart-trash-bin-preview.svg" alt="Illustrated preview of a sensor-equipped smart trash bin">
+            </a>
+            <div class="project-content">
+              <h3>Smart Trash Bin</h3>
+              <p>A school waste-management project that uses sensors to sort waste and send a text alert when the bin needs to be emptied.</p>
+              <ul class="tag-list" aria-label="Technologies"><li>Arduino Uno</li><li>Ultrasonic sensor</li><li>GSM module</li></ul>
+              <div class="project-links"><a href="https://github.com/">GitHub <span aria-hidden="true">↗</span></a><a href="https://www.scribd.com/document/625323348/SMART-TRASH-BIN" target="_blank" rel="noopener noreferrer">View Document <span aria-hidden="true">↗</span></a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container contact-section" id="contact">
+      <div class="contact-copy">
+        <p class="eyebrow">Have a project in mind?</p>
+        <h2>Let's make something <span class="text-accent">useful.</span></h2>
+        <p>I'm always happy to connect, learn, and explore new opportunities. Drop me a message and let's talk.</p>
+      </div>
+      <div class="contact-details">
+        <a class="email-link" href="mailto:a.diolata.64267.dc@umindanao.edu.ph">a.diolata.64267.dc@umindanao.edu.ph <span aria-hidden="true">↗</span></a>
+        <ul class="social-links" aria-label="Social links">
+          <li><a href="https://github.com/ArljayDiolata" aria-label="GitHub"><span aria-hidden="true">GH</span> GitHub</a></li>
+          <li><a href="https://www.facebook.com/GodHayuri/" aria-label="Facebook"><span aria-hidden="true">f</span> Facebook</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <a class="logo" href="#home" aria-label="Back to top">AMD<span>.</span></a>
+      <p>© 2026 Arljay Marc Diolata. All rights reserved.</p>
+      <a class="back-to-top" href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
